@@ -20,6 +20,7 @@ lib64/
 parts/
 sdist/
 var/
+ejercicios/
 *.egg-info/
 .installed.cfg
 *.egg
